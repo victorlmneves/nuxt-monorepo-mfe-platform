@@ -5,7 +5,7 @@
   "pnpm": {
     "overrides": {
       "esbuild": "0.27.7",
-      "webpack": "5.98.0",
+      "webpack": "5.104.1",
       "postcss": "^8.4.0"
     }
   },
@@ -32,7 +32,7 @@
   "devDependencies": {
     "@nuxt/webpack-builder": "^4.3.0",
     "turbo": "^2.0.0",
-    "webpack": "5.98.0",
+    "webpack": "5.104.1",
     "webpack-cli": "^6.0.1",
     "css-loader": "^7.1.0",
     "style-loader": "^4.0.0",
